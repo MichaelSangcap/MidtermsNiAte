@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Activities Homepage</title>
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      background-color: #ffe6f0;
+      text-align: center;
+      margin: 0;
+      padding: 50px 20px;
+    }
+    h1 {
+      color: #ff1493;
+      margin-bottom: 10px;
+    }
+    h2 {
+      color: #ff69b4;
+      margin-bottom: 40px;
+    }
+    .container {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 30px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 4px 8px rgba(255,105,180,0.3);
+      padding: 30px;
+      width: 250px;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 16px rgba(255,105,180,0.5);
+    }
+    a {
+      text-decoration: none;
+      color: #ff1493;
+      font-weight: bold;
+      display: block;
+      margin-top: 15px;
+      font-size: 18px;
+    }
+    a:hover {
+      color: #c71585;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🌸 Welcome to My HTML Activities 🌸</h1>
+  <h2>Select an activity to view:</h2>
+
+  <div class="container">
+    <div class="card">
+      <h3>🎵 Audio and Video Activity</h3>
+      <p>Explore my playlist with songs and videos.</p>
+      <a href="Audio&Vid.html">Open Activity</a>
+    </div>
+
+    <div class="card">
+      <h3>🎬 My Top 10 List</h3>
+      <p>See my favorite movies, songs, and idols.</p>
+      <a href="MyTop10.html">Open Activity</a>
+    </div>
+
+    <div class="card">
+      <h3>📅 Weekly Schedule</h3>
+      <p>View my weekly plan and daily activities.</p>
+      <a href="WeeklySched.html">Open Activity</a>
+    </div>
+  </div>
+
+</body>
+</html>
